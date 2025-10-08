@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NM$L | 模因奇迹：新财富与新幸运</title>
+    <!-- 引入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 引入 'Orbitron' 字体作为标题辅助，具有更强的几何和未来感。 */
+        /* 主体仍使用 Inter 保证可读性 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Orbitron:wght@400..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            /* 赛博朋克/霓虹背景：深紫/蓝的径向渐变 */
+            background: radial-gradient(circle at center, #1a0f3d 0%, #060318 100%);
+        }
+
+        /* 为 NM$L 标志和主要标题定义霓虹光效 */
+        .neon-text-main {
+            font-family: 'Orbitron', sans-serif; /* 已更换为 Orbitron */
+            color: #9333ea; /* 紫色 */
+            text-shadow: 
+                0 0 5px #f472b6, /* 粉色光晕 */
+                0 0 10px #9333ea, /* 自身紫色光晕 */
+                0 0 20px #8b5cf6, /* 蓝紫光晕 */
+                0 0 40px #6d28d9; /* 远距离光晕 */
+        }
+        
+        /* 定义模因币 $ 的绿色霓虹光效 */
+        .neon-text-green {
+            color: #10b981; /* 绿色 */
+            text-shadow: 
+                0 0 5px #34d399, 
+                0 0 10px #10b981,
+                0 0 20px #059669;
+        }
+
+        /* 定义动感按钮样式 */
+        .btn-neon {
+            background-color: #f472b6; /* 亮粉色 */
+            color: #1a0f3d;
+            box-shadow: 0 0 10px #f472b6, 0 0 20px #ec4899;
+            transition: all 0.2s ease-in-out;
+            font-weight: 700;
+        }
+        .btn-neon:hover {
+            background-color: #ec4899; 
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #f472b6, 0 0 30px #ec4899;
+        }
+        
+        /* 卡片边框霓虹效果 */
+        .card-neon-border {
+             /* 确保卡片主体略微透明 */
+            border: 2px solid #9333ea; 
+            box-shadow: 0 0 8px #9333ea;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+
+    <!-- 导航栏 (Nav Bar) -->
+    <header class="p-4 bg-black/40 backdrop-blur-md shadow-lg sticky top-0 z-10 border-b border-pink-500/30">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            
+            <!-- Logo 区块：NM$L 文本 Logo -->
+            <!-- 
+            如果您想使用自定义图片作为 Logo，请取消注释下方代码，并替换 'NM$L_LOGO_URL' 为您的图片链接。
+            同时，请删除或注释掉下面的 NM$L 文本 Logo 以避免重复。
+            
+            <a href="#" class="flex items-center">
+                <img src="NM$L_LOGO_URL" alt="NM$L Logo" class="h-8 md:h-10">
+            </a>
+            -->
+            <a href="#" class="text-3xl font-extrabold tracking-widest neon-text-main">
+                NM<span class="neon-text-green">$</span>L
+            </a>
+            
+            <nav class="space-x-4 hidden sm:block">
+                <a href="#about" class="text-pink-400 hover:text-white transition uppercase font-medium">解析</a>
+                <a href="#vision" class="text-pink-400 hover:text-white transition uppercase font-medium">愿景</a>
+                <!-- 已移除社群链接 -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-4 md:p-10">
+        
+        <!-- 英雄区 (Hero Section) - 强调模因和活力 -->
+        <section id="hero" class="text-center py-20 md:py-32">
+            <p class="text-xl md:text-3xl font-bold text-pink-400 mb-4">
+                模因宇宙的崭新符号
+            </p>
+            <h2 class="text-7xl md:text-9xl font-black mb-6 leading-tight">
+                <span class="neon-text-main">NM</span><span class="neon-text-green">$</span><span class="neon-text-main">L</span>
+            </h2>
+            <p class="text-2xl md:text-4xl font-light text-gray-200 mb-10 max-w-4xl mx-auto">
+                NM$L 是由孙笑川先生发明的金句，如今，它象征着：<br class="hidden sm:block"> 新奇迹（New Miracle），财富符号（<span class="neon-text-green">$</span>），永恒幸运（Luck）！
+            </p>
+            <div class="flex justify-center">
+                <!-- 重点呼吁链接，直接跳转到购买页面，在新窗口打开 -->
+                <a href="https://four.meme/zh-TW/token/0xea2435c00e4c47de8949e4b414b052796de84444" target="_blank" class="btn-neon font-bold py-4 px-10 rounded-xl shadow-2xl text-xl uppercase inline-block">
+                    发射！获取 NM$L (Swap Now)
+                </a>
+                <!-- 已移除 '加入赛博社群' 链接 -->
+            </div>
+        </section>
+
+        <!-- NM$L 文化解析 (Meaning Section) - 动态卡片设计 -->
+        <section id="about" class="py-16 md:py-24">
+            <h3 class="text-4xl md:text-5xl font-extrabold text-center mb-16 text-pink-400">
+                NM$L：解码模因能量
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- N - New -->
+                <div class="bg-gray-900/70 p-6 rounded-2xl shadow-2xl transition duration-300 hover:scale-105 card-neon-border">
+                    <div class="text-6xl mb-4">🆕</div>
+                    <h4 class="text-3xl font-bold mb-2 text-pink-400">N — New (新)</h4>
+                    <p class="text-gray-300 text-lg">
+                        崭新、革新与希望。 代表品牌永远追求新生、突破与创新的精神，永不停止进步。
+                    </p>
+                </div>
+
+                <!-- M - Miracle -->
+                <div class="bg-gray-900/70 p-6 rounded-2xl shadow-2xl transition duration-300 hover:scale-105 card-neon-border">
+                    <div class="text-6xl mb-4">💫</div>
+                    <h4 class="text-3xl font-bold mb-2 text-pink-400">M — Miracle (奇迹)</h4>
+                    <p class="text-gray-300 text-lg">
+                        奇迹、创造美好、带来好运。 寓意人生皆有奇迹，模因力量无限，相信奇迹就在眼前。
+                    </p>
+                </div>
+
+                <!-- $ - Value/Wealth -->
+                <div class="bg-gray-900/70 p-6 rounded-2xl shadow-2xl transition duration-300 hover:scale-105 card-neon-border">
+                    <div class="text-6xl mb-4 text-green-400">💲</div>
+                    <h4 class="text-3xl font-bold mb-2 text-green-400">$ — Value/Wealth</h4>
+                    <p class="text-gray-300 text-lg">
+                        财富与价值的象征。 意味着繁荣昌盛、生意兴隆、财源滚滚，是我们共同的财富目标。
+                    </p>
+                </div>
+
+                <!-- L - Luck -->
+                <div class="bg-gray-900/70 p-6 rounded-2xl shadow-2xl transition duration-300 hover:scale-105 card-neon-border">
+                    <div class="text-6xl mb-4">🔮</div>
+                    <h4 class="text-3xl font-bold mb-2 text-pink-400">L — Luck (幸运)</h4>
+                    <p class="text-gray-300 text-lg">
+                        幸运与步步高升。 寓意吉祥好运常伴左右，步步高升，让 NM$L 成为您的幸运符。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 愿景与文化核心 (Vision Section) -->
+        <section id="vision" class="py-16 md:py-24 bg-purple-900/30 rounded-3xl p-8 shadow-inner border border-purple-500/50">
+            <h3 class="text-4xl md:text-5xl font-extrabold text-center mb-8 text-pink-400">
+                NM$L 宣言：一个不断创造奇迹的符号
+            </h3>
+            <div class="max-w-3xl mx-auto text-xl text-gray-100 leading-relaxed text-center">
+                <p class="mb-4">
+                    NM$L 继承了其原始金句中的社群能量与精神内核。它是一个超越货币本身的符号，代表着乐观、创新，以及对财富与幸运的共同追求。
+                </p>
+                <p class="font-semibold text-pink-300">
+                    我们致力于建立一个充满活力、开放、且模因友好的社群，将 NM$L 打造成 Web3 世界里最具识别度和正能量的文化代币。
+                </p>
+            </div>
+        </section>
+
+        <!-- 合约信息 (Contract Info Section) -->
+        <section id="community" class="py-16 md:py-24 text-center">
+            <h3 class="text-4xl md:text-5xl font-extrabold mb-8 text-pink-400">
+                NM$L 合约信息
+            </h3>
+            <p class="text-xl text-gray-300 mb-12">
+                NM$L 文化资产的唯一标识，请务必确认地址正确性。
+            </p>
+
+            <div class="p-6 bg-gray-900/70 rounded-xl max-w-xl mx-auto shadow-2xl border-2 border-green-500/50">
+                <p class="font-mono text-lg text-green-400 mb-2">合约地址 (Contract Address)</p>
+                <!-- 合约地址已更新 -->
+                <code class="text-xl md:text-2xl bg-gray-700/50 text-green-300 p-3 rounded-lg break-all neon-text-green">
+                    0xea2435c00e4c47de8949e4b414b052796de84444
+                </code>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚 (Footer) -->
+    <footer class="p-8 bg-black/40 text-center text-gray-500 border-t border-purple-500/30">
+        <p>&copy; 2025 NM$L Culture. All rights reserved. 🚀</p>
+        <p class="text-sm mt-2">NM$L 文化符号源于孙笑川先生发明的金句。</p>
+    </footer>
+
+</body>
+</html>
